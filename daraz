@@ -1,0 +1,24 @@
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(headless=False)
+    page = browser.new_page()
+    page.goto("http://www.daraz.com.np")
+
+
+    # page.type("input[name='q']","laptop")
+    
+
+    # page.click(".search-box__button--1oH7")
+    # page.click(".picture-wrapper.jBwCF")
+    # page.click(".next-number-picker-input-wrap")
+    # page.click(".next-icon next-icon-add next-icon-medium")
+    # page.click(".add-to-cart-buy-now-btn")
+    # page.click(".iweb-dialog-wrap.lzd-login-signup-popup-wrapper")
+    # # page.click(".pdp-block.pdp-block__delivery-seller")
+    # # page.click(".pdp-block module")
+    # # page.click(".pdp-block fixed-width-full pdp-block__add-on-service")
+    # print(input("enter any key"))
+   
+    
+    
