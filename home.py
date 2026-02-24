@@ -14,7 +14,8 @@ with sync_playwright() as p:
     page.click(".search-box__button--1oH7")
     page.click(".picture-wrapper.jBwCF")
     page.click(".next-number-picker-input-wrap")
-    # quantity
+    # quantity asgfgh
+
     page.click(".next-icon.next-icon-add.next-icon-medium")
     # Add to card
     page.click("text=Add to Cart")
